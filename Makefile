@@ -21,3 +21,6 @@ generate-python:
 		--pyi_out=gen/python \
 		--grpc_python_out=gen/python \
 		$(PROTO_FILE)
+	touch gen/python/recommendations/__init__.py
+	touch gen/python/recommendations/v1/__init__.py
+	touch gen/python/recommendations/py.typed
