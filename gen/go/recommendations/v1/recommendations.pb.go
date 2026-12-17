@@ -84,6 +84,7 @@ func (x *GetRecommendationsRequest) GetLimit() uint32 {
 type GetRecommendationsResponse struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	PhotoIds      []string               `protobuf:"bytes,1,rep,name=photo_ids,json=photoIds,proto3" json:"photo_ids,omitempty"`
+	Total         uint64                 `protobuf:"varint,2,opt,name=total,proto3" json:"total,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -125,6 +126,13 @@ func (x *GetRecommendationsResponse) GetPhotoIds() []string {
 	return nil
 }
 
+func (x *GetRecommendationsResponse) GetTotal() uint64 {
+	if x != nil {
+		return x.Total
+	}
+	return 0
+}
+
 var File_recommendations_v1_recommendations_proto protoreflect.FileDescriptor
 
 const file_recommendations_v1_recommendations_proto_rawDesc = "" +
@@ -135,9 +143,10 @@ const file_recommendations_v1_recommendations_proto_rawDesc = "" +
 	"\x06offset\x18\x02 \x01(\x04R\x06offset\x12\x14\n" +
 	"\x05limit\x18\x03 \x01(\rR\x05limitB\n" +
 	"\n" +
-	"\b_user_id\"9\n" +
+	"\b_user_id\"O\n" +
 	"\x1aGetRecommendationsResponse\x12\x1b\n" +
-	"\tphoto_ids\x18\x01 \x03(\tR\bphotoIds2\x8c\x01\n" +
+	"\tphoto_ids\x18\x01 \x03(\tR\bphotoIds\x12\x14\n" +
+	"\x05total\x18\x02 \x01(\x04R\x05total2\x8c\x01\n" +
 	"\x15RecommendationService\x12s\n" +
 	"\x12GetRecommendations\x12-.recommendations.v1.GetRecommendationsRequest\x1a..recommendations.v1.GetRecommendationsResponseBHZFgithub.com/phowv/contracts/gen/go/recommendations/v1;recommendationsv1b\x06proto3"
 

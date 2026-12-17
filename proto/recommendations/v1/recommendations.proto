@@ -17,4 +17,5 @@ message GetRecommendationsRequest {
 
 message GetRecommendationsResponse {
     repeated string photo_ids = 1;
+    uint64 total = 2;
 }

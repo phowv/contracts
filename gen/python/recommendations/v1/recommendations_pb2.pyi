@@ -17,7 +17,9 @@ class GetRecommendationsRequest(_message.Message):
     def __init__(self, user_id: _Optional[str] = ..., offset: _Optional[int] = ..., limit: _Optional[int] = ...) -> None: ...
 
 class GetRecommendationsResponse(_message.Message):
-    __slots__ = ("photo_ids",)
+    __slots__ = ("photo_ids", "total")
     PHOTO_IDS_FIELD_NUMBER: _ClassVar[int]
+    TOTAL_FIELD_NUMBER: _ClassVar[int]
     photo_ids: _containers.RepeatedScalarFieldContainer[str]
-    def __init__(self, photo_ids: _Optional[_Iterable[str]] = ...) -> None: ...
+    total: int
+    def __init__(self, photo_ids: _Optional[_Iterable[str]] = ..., total: _Optional[int] = ...) -> None: ...

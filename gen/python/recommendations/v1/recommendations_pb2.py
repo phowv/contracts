@@ -24,7 +24,7 @@ _sym_db = _symbol_database.Default()
 
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n(recommendations/v1/recommendations.proto\x12\x12recommendations.v1\"\\\n\x19GetRecommendationsRequest\x12\x14\n\x07user_id\x18\x01 \x01(\tH\x00\x88\x01\x01\x12\x0e\n\x06offset\x18\x02 \x01(\x04\x12\r\n\x05limit\x18\x03 \x01(\rB\n\n\x08_user_id\"/\n\x1aGetRecommendationsResponse\x12\x11\n\tphoto_ids\x18\x01 \x03(\t2\x8c\x01\n\x15RecommendationService\x12s\n\x12GetRecommendations\x12-.recommendations.v1.GetRecommendationsRequest\x1a..recommendations.v1.GetRecommendationsResponseBHZFgithub.com/phowv/contracts/gen/go/recommendations/v1;recommendationsv1b\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n(recommendations/v1/recommendations.proto\x12\x12recommendations.v1\"\\\n\x19GetRecommendationsRequest\x12\x14\n\x07user_id\x18\x01 \x01(\tH\x00\x88\x01\x01\x12\x0e\n\x06offset\x18\x02 \x01(\x04\x12\r\n\x05limit\x18\x03 \x01(\rB\n\n\x08_user_id\">\n\x1aGetRecommendationsResponse\x12\x11\n\tphoto_ids\x18\x01 \x03(\t\x12\r\n\x05total\x18\x02 \x01(\x04\x32\x8c\x01\n\x15RecommendationService\x12s\n\x12GetRecommendations\x12-.recommendations.v1.GetRecommendationsRequest\x1a..recommendations.v1.GetRecommendationsResponseBHZFgithub.com/phowv/contracts/gen/go/recommendations/v1;recommendationsv1b\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)
@@ -35,7 +35,7 @@ if not _descriptor._USE_C_DESCRIPTORS:
   _globals['_GETRECOMMENDATIONSREQUEST']._serialized_start=64
   _globals['_GETRECOMMENDATIONSREQUEST']._serialized_end=156
   _globals['_GETRECOMMENDATIONSRESPONSE']._serialized_start=158
-  _globals['_GETRECOMMENDATIONSRESPONSE']._serialized_end=205
-  _globals['_RECOMMENDATIONSERVICE']._serialized_start=208
-  _globals['_RECOMMENDATIONSERVICE']._serialized_end=348
+  _globals['_GETRECOMMENDATIONSRESPONSE']._serialized_end=220
+  _globals['_RECOMMENDATIONSERVICE']._serialized_start=223
+  _globals['_RECOMMENDATIONSERVICE']._serialized_end=363
 # @@protoc_insertion_point(module_scope)
